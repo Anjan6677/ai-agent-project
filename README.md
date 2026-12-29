@@ -7,6 +7,7 @@ and writes the final answer. It can do multi-step tasks.
 ## Tools
 - calculator: adds two numbers
 - word_count: counts words in text
+- current_date: returns today's date
 
 ## Run
 1. pip install -r requirements.txt
