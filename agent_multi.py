@@ -16,11 +16,14 @@ schema = [
      "description": "Count words in text",
      "parameters": {"type": "object", "properties": {
         "text": {"type": "string"}}, "required": ["text"]}}},
+    {"type": "function", "function": {"name": "current_date",
+     "description": "Get today's date",
+     "parameters": {"type": "object", "properties": {}}}},
 ]
 
 messages = [
     {"role": "system", "content": "Always use the tools for calculations and word counting. Never answer directly."},
-    {"role": "user", "content": "Add 250 and 175. Also count the words in: Anjan is building an AI agent project"},
+    {"role": "user", "content": "What is today's date? Also add 100 and 23"},
 ]
 
 for step in range(5):
